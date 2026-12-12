@@ -19,7 +19,7 @@ This is the third "brain" for the same robot, next to the Arduino Uno and BBC mi
 
 ![Robot 1 in auto-avoid mode (from the animation)](Images/robot1_animation_preview.gif)
 
-**▶ 3D animation:** [Images/robot1_animation.mp4](Images/robot1_animation.mp4). It shows driving, the wall stop, auto avoid and line follow. It was made for the micro:bit edition, but the robot drives the same way with this program.
+**▶ 3D animation:** [Images/robot1_animation.mp4](Images/robot1_animation.mp4). It shows driving, the wall stop, auto avoid and line follow. The ESP32 deck goes in during the build, and the driving follows a copy of the ESP32 program.
 
 | Folder | What's inside |
 |---|---|

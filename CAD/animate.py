@@ -2,7 +2,7 @@
 """NAFSAN ROBOTICS R1 (ESP32 edition) - 3D animation video.
 
 Assembly fly-in, phone-app driving, the wall stop, auto obstacle avoid and line follow. The robot is driven
-by a Python copy of the robot program (MakeCode/robot.ts: same drive mixes, same avoid steps, same
+by a Python copy of the robot program (the ESP32 sketch in Firmware/: same drive mixes, same avoid steps, same
 line-follow rules, 50 Hz control loop, sonar every 60 ms), so the video shows what the real robot does.
 
 Run:  python animate.py              -> ../Images/robot1_animation.mp4 (+ a short GIF preview)
@@ -40,7 +40,7 @@ FONT_R = r"C:\Windows\Fonts\segoeui.ttf"
 WALL_C = (255, 183, 77)
 LINE_C = (34, 36, 40)
 
-# ============================================================================ firmware copy (robot.ts)
+# ============================================================================ firmware copy (the ESP32 sketch)
 STOP_DISTANCE_CM, AVOID_DISTANCE_CM = 15, 25
 TURN_SPEED_PCT, CURVE_INNER_PCT = 80, 35
 TICK = 0.02                            # control loop, s
