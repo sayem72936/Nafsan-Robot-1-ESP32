@@ -11,7 +11,7 @@ It has 3 modes: manual, auto obstacle avoid and line follow.
 
 This is the third "brain" for the same robot, next to the Arduino Uno and BBC micro:bit editions. The body, motors, wheels and battery are the same. What's different in the ESP32 edition:
 
-- **The ESP32 deck.** A small printed plate carries the ESP32 (lying pins-up in a cradle, so Dupont wires plug straight onto it) and the PCA9685. The deck has the same 4 screw holes as the micro:bit's micro:Driver, so it sits on the same 4 pillars (now 15 mm tall).
+- **The ESP32 deck.** A small printed plate carries the ESP32 (lying pins-up in a cradle, so Dupont wires plug straight onto it) and the PCA9685. The deck has the same 4 screw holes as the micro:bit's electronics carrier, so it sits on the same 4 pillars (now 15 mm tall).
 - **Two DRV8833 motor drivers.** They lie on the plate beside the deck, left motors on one and right motors on the other.
 - **Bluetooth and Wi-Fi are built into the ESP32.** There is no module to wire, and new programs can be uploaded **over Wi-Fi**.
 - **A passive buzzer** is the horn. The optional head / tail lights hang on GPIO 4.
